@@ -1,0 +1,9 @@
+{
+  "name": "wisp-proxy",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "@mercuryworkshop/wisp-js": "latest"
+  }
+}
+
